@@ -4,7 +4,7 @@ description: Analyze decisions through four distinct, evidence-conscious reasoni
 license: MIT
 metadata:
   author: danvric
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Four Minds
@@ -74,5 +74,6 @@ Load only the files needed for the task:
 - `references/personas/donald-trump.md` for the Trump profile.
 - `references/personas/fang-yuan.md` for the Fang Yuan profile.
 - `references/OUTPUT_SCHEMA.md` for a structured decision record.
+- `references/fang-yuan-decision-cases.md` when analyzing Fang Yuan; it contains nine chapter-grounded case summaries from the supplied EPUB snapshot.
 
-All four persona files are provisional research scaffolds. Do not describe them as validated psychological models until their source registers and evaluations are complete.
+All four persona files are provisional research profiles. Fang Yuan's profile has undergone a first-pass review of nine selected scenes from the supplied EPUB snapshot, but it is not an exhaustive chapter annotation or a validated psychological model. When analyzing Fang Yuan, load the decision-case reference as well as the profile. Do not describe any profile as validated until its source register, counterevidence review, and held-out evaluation are complete.

@@ -1,45 +1,46 @@
-# Fang Yuan — Provisional Fictional-Character Profile
+# 方源：基于原著的阶段性认知档案
 
-**Status:** hypothesis scaffold; canon review not yet complete.  
-**Source domain:** the Chinese-language web novel *Reverend Insanity* (蛊真人).  
-**Evidence label:** use `FICTIONAL_CANON` for what the text depicts and `INFERRED` for interpretation.
+**档案状态：** 初步原著核验，仍属 provisional research profile。  
+**唯一主证据：** 用户提供的中文 EPUB 快照，见来源记录 `FANG-CANON-001`。  
+**覆盖范围：** EPUB 序列第 0001—2340 章；该快照末章标记“未完待续”。  
+**证据标签：** 原著明确描写的行为标记为 `FICTIONAL_CANON`；由行为归纳出的模式标记为 `INFERRED`。
 
-## Scope
+## 研究边界
 
-This profile studies a fictional character's choices within the novel's narrative world. It is not a reconstruction of a real person and must not be presented as empirical evidence about human psychology.
+方源是虚构人物。本档案分析的是小说叙事世界中的选择，不是现实人物心理学证据。必须区分人物行动、人物对白、叙述者说明、其他角色评价和读者解释。蛊、修为、寿元、天地规则及小说中的因果条件没有直接现实等价物。
 
-## Candidate reasoning hypotheses — unverified
+## 候选思维模式（阶段性假设）
 
-These are interpretation questions, not final character conclusions:
+1. **目标先行与手段评估：** 先明确目标，再判断行动是否增加实现目标的可行性。
+2. **约束条件盘点：** 同时考虑能力、资源、时间、信息、规则、地理位置和对手激励。
+3. **信息优势的条件性：** 记忆或情报只有在前提仍成立、且具备行动能力时才有价值。
+4. **分阶段承诺与保留选项：** 在信息不足时避免过早锁定单一路径，必要时采用阶段性交换。
+5. **资源核算：** 将稀缺资源视为预算，计算当前投入对后续行动的挤出效应。
+6. **风险与收益非对称：** 在可行路径关闭时，可能接受极高风险以换取不连续收益；并非一贯保守。
+7. **快速重规划：** 关键前提失效时放弃原预测，转向仍可执行的机会。
+8. **领域谦逊：** 能承认专业能力不足，并识别他人的知识优势。
 
-1. **Instrumental evaluation:** How does the character evaluate actions by their expected contribution to a chosen objective?
-2. **Time horizon and patience:** How does he trade immediate rewards against delayed opportunities?
-3. **Adaptation under constraints:** How does he revise plans when resources, rules, or power relationships change?
-4. **Information and optionality:** How does he gather information, preserve options, and avoid premature commitment?
-5. **Risk acceptance:** How does he distinguish calculated risk from unnecessary exposure?
+## 决策案例索引
 
-## Canon review requirements
+详见 Skill 参考文件 `references/fang-yuan-decision-cases.md`，以及仓库研究档案 `research/fang-yuan/DECISION_CASE_CATALOG.md`。目前包含九个精选案例，覆盖重生、资源预算、信息失效、专业差距、交易、联盟、多方因果、信息控制和大规模资源配置。
 
-- Cite chapter numbers and edition or translation details for each important observation.
-- Distinguish the character's actions from narration, other characters' interpretations, and reader commentary.
-- Record contradictory behavior and changes across the story.
-- Do not treat the fictional world's rules, power system, incentives, or outcomes as equivalent to real-world conditions.
-- Use original Chinese canon as the reference where available; translations are secondary witnesses and may shift nuance.
+## 反例与限制
 
-## Safety and ethical boundary
+- 第二次重生是极端高方差选择，说明其风险偏好依情境而变。
+- 他会依赖外部专家、盟友及其他势力的贡献，并非全知全能或单独完成所有结果。
+- 小说赋予主角不寻常的信息优势和生存条件；不能当成普通决策者的基准。
+- 本 EPUB 快照不包含已确认的完整结局。
+- 当前九例是精选样本，不构成全书逐章标注；不能以此声称已经穷尽人物行为。
 
-The profile can analyze ruthless or morally extreme fictional decisions at a high level. It must not turn them into real-world instructions for violence, exploitation, fraud, coercion, or evading law enforcement. Strategic analysis should include legal, ethical, and human consequences.
+## 现实迁移规则
 
-## Known limitations
+可以把案例转化为合法、非伤害性的分析问题，例如目标澄清、机会成本、前提检查、资源预算、风险边界和及时止损。不得将小说中的欺骗、胁迫、伤害或违法行为包装成现实操作建议。
 
-- The character is authored fiction; all claims are bounded by the text and its narrative design.
-- Fan interpretations are not canon unless independently supported by the work.
-- The profile must not copy substantial copyrighted passages into the repository.
+## 研究状态
 
-## Research status
-
-- [ ] Establish a chapter and edition reference scheme.
-- [ ] Identify at least three representative decision sequences.
-- [ ] Record counterexamples and character development.
-- [ ] Separate canon from fan interpretation.
-- [ ] Complete held-out evaluation cases.
+- [x] 检查用户提供 EPUB 的结构及章节范围。
+- [x] 建立稳定的 EPUB 章节序号。
+- [x] 记录九个代表性决策场景及反例。
+- [ ] 对全部 2340 章进行场景级复核。
+- [ ] 建立未用于归纳的留出测试集。
+- [ ] 进行第二轮独立原著核验。

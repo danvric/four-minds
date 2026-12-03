@@ -1,10 +1,8 @@
 # Source Registers
 
-Create one source register per profile as research begins. Suggested filenames:
+Source registers document bibliographic identity, provenance, scope, and limitations.
 
-- `elon-musk-sources.md`
-- `steve-jobs-sources.md`
-- `donald-trump-sources.md`
-- `fang-yuan-sources.md`
+Current records:
+- `fang-yuan-sources.md` — user-supplied Chinese EPUB snapshot and chapter reference convention.
 
-Use the template in `templates/source-record.md`. Every substantive claim in a persona profile should be traceable to one or more source IDs. Do not add fabricated or placeholder URLs as if they were real sources.
+Use `templates/source-record.md` for new records. Every substantial claim in a persona profile should be traceable to one or more source IDs. The source register must not include chapter text or full-text exports.

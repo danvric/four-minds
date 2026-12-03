@@ -11,12 +11,12 @@ htmlcov/
 .venv/
 venv/
 
-# Secrets and local configuration
+# Secrets
 .env
 .env.*
 !.env.example
 
-# Editors and operating systems
+# Editors / OS
 .vscode/
 .idea/
 .DS_Store
@@ -25,3 +25,13 @@ Thumbs.db
 # Local outputs
 *.log
 outputs/
+
+# Private source material and local derived corpus
+*.epub
+*.mobi
+*.azw
+*.azw3
+*.sqlite3
+*.db
+data/private/
+research/private/
