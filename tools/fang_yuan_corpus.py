@@ -56,14 +56,22 @@ def iter_chapters(epub: Path):
 
 
 def audit(epub: Path) -> dict[str, object]:
-    chapters = list(iter_chapters(epub))
-    if not chapters:
+    count = 0
+    first_number = None
+    last_number = None
+    last_text = ""
+    for number, _title, body in iter_chapters(epub):
+        count += 1
+        if first_number is None:
+            first_number = number
+        last_number = number
+        last_text = body
+    if count == 0:
         raise ValueError("No chapterNNNN.xhtml documents found in the EPUB.")
-    last_text = chapters[-1][2]
     return {
-        "chapter_count": len(chapters),
-        "first_chapter": chapters[0][0],
-        "last_chapter": chapters[-1][0],
+        "chapter_count": count,
+        "first_chapter": first_number,
+        "last_chapter": last_number,
         "last_chapter_unfinished": "未完待续" in last_text,
     }
 
@@ -77,7 +85,8 @@ def build(epub: Path, database: Path, replace: bool = False) -> dict[str, object
         database.unlink()
     with sqlite3.connect(database) as conn:
         conn.execute(
-            "CREATE TABLE chapters (number INTEGER PRIMARY KEY, title TEXT NOT NULL, body TEXT NOT NULL)"
+            "CREATE TABLE chapters ("
+            "number INTEGER PRIMARY KEY, title TEXT NOT NULL, body TEXT NOT NULL)"
         )
         conn.executemany(
             "INSERT INTO chapters(number, title, body) VALUES (?, ?, ?)",
@@ -123,7 +132,10 @@ def main() -> int:
     build_parser.add_argument("epub", type=Path)
     build_parser.add_argument("--replace", action="store_true")
 
-    search_parser = sub.add_parser("search", help="Search literal phrases; space-separated terms use AND.")
+    search_parser = sub.add_parser(
+        "search",
+        help="Search literal phrases; space-separated terms use AND.",
+    )
     search_parser.add_argument("query")
 
     chapter_parser = sub.add_parser("chapter", help="Print one chapter from the local database.")
