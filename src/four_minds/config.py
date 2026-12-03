@@ -30,7 +30,7 @@ class Settings:
     timeout: int = 60
 
     @classmethod
-    def from_env(cls, project_root: Path | None = None) -> "Settings":
+    def from_env(cls, project_root: Path | None = None) -> Settings:
         root = project_root or Path.cwd()
         _load_dotenv(root / ".env")
         api_key = os.getenv("FOUR_MINDS_API_KEY", "").strip()
