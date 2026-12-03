@@ -1,3 +1,4 @@
+# isort: skip_file
 from pathlib import Path
 
 from four_minds.personas import PERSONAS, load_persona_profile
@@ -10,8 +11,12 @@ def test_all_persona_profiles_exist_and_are_provisional() -> None:
     assert set(PERSONAS) == {"musk", "jobs", "trump", "fang-yuan"}
     for slug in PERSONAS:
         profile = load_persona_profile(slug)
-        assert "Provisional" in profile
-        assert "Research status" in profile
+        if slug == "fang-yuan":
+            assert "初步原著核验" in profile
+            assert "研究状态" in profile
+        else:
+            assert "Provisional" in profile
+            assert "Research status" in profile
 
 
 def test_skill_and_runtime_persona_copies_are_synchronized() -> None:
