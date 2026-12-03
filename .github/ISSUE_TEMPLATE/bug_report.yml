@@ -1,0 +1,41 @@
+name: Bug report
+description: Report a reproducible defect in the CLI, Skill, or documentation.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include API keys, personal data, or private conversation content."
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: A concise description of the defect.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Run ... 2. Enter ... 3. Observe ..."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Four Minds version
+      placeholder: "0.1.0"
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      placeholder: "3.12.0"
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized error output
+      description: Remove secrets and personal information before pasting.
