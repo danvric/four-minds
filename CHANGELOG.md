@@ -15,6 +15,10 @@
 - The TXT is suitable as the direct Volume III–IV reading source but has not been proven complete or text-identical to the EPUB; the Volume IV boundary differs by one chapter from the earlier EPUB audit.
 - The reviewed sequence now covers 649 / 2,340 chapters (27.74%) according to the prior EPUB structural map; the novel snapshot remains unfinished.
 
+### Research progress
+- Began Volume V review; chapters 1–210 are covered, with the formal holdout paused at missing chapter 211.
+- Added Volume V holdout plan, coverage, and interim log. The six missing chapter headings remain unresolved.
+
 ## [0.3.0] - 2026-12-04
 
 ### Added

@@ -44,7 +44,9 @@
 - [x] Complete Fang Yuan Volume III sequential review (TXT volume-local chapters 1–244) and self-evaluate held-out chapters 41–244.
 - [x] Complete Fang Yuan Volume IV sequential review (TXT volume-local chapters 1–372) and self-evaluate held-out chapters 21–372.
 - [x] Revise the provisional Fang Yuan profile with Volume III–IV evidence and counterexamples.
-- [ ] Continue sequential review with Volume V; fill the six missing TXT chapter headings before declaring the volume complete.
+- [x] Begin Volume V sequential review; complete chapters 1–210 in the TXT.
+- [ ] Restore and review missing Volume V chapters 211, 411, 511, 611, 677, and 811 before declaring the volume complete.
+- [ ] Continue Volume V sequential review from chapter 211.
 - [ ] Independently evaluate the Fang Yuan profile using an evaluator who did not participate in its synthesis.
 - [ ] Record retrospective prior snapshots for the already-started Musk, Jobs, and Trump research threads; do not use them as blind baselines.
 

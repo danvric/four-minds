@@ -23,7 +23,7 @@ Research currently uses two user-supplied snapshots:
 - FANG-CANON-001: Chinese EPUB; used for Volumes I–II (global sequence 0001–0405).
 - FANG-CANON-002: Chinese TXT; used for Volumes III–IV (volume-local chapters 1–244 and 1–372).
 
-The first four volumes have been reviewed sequentially: 1,021 volume-local chapter entries (199 + 206 + 244 + 372). Volumes III and IV each include a pre-registered held-out range evaluated by researcher self-assessment, not an independent blind review. The old EPUB audit and new TXT differ by one chapter in the Volume IV boundary; until the EPUB can be compared directly, volume-local numbering is authoritative for TXT-based work and global numbering after 0649 is provisional.
+The first four volumes have been reviewed sequentially: 1,021 volume-local chapter entries (199 + 206 + 244 + 372). An additional 210 chapters of Volume V have been reviewed, with chapters 1–20 as pilot and 21–210 as interim holdout work. Volume V is paused at the first missing chapter heading (211). The old EPUB audit and new TXT differ by one chapter in the Volume IV boundary; until the EPUB can be compared directly, volume-local numbering is authoritative for TXT-based work and global numbering after 0649 is provisional.
 
 The TXT contains 2,334 detected chapter headings. Its fifth volume has six chapter numbers not detected by the structural audit (211, 411, 511, 611, 677, 811). Its Volume IV has 372 headings, while the earlier EPUB audit recorded 373 chapters for that volume; this one-chapter boundary discrepancy remains unresolved because the EPUB is not currently accessible. The TXT has not been proven complete or text-identical to the EPUB. See `research/fang-yuan/TXT_AUDIT.md`.
 
@@ -60,6 +60,9 @@ See:
 - `research/fang-yuan/VOLUME_IV_DECISION_CASES.md`
 - `research/fang-yuan/VOLUME_IV_HOLDOUT_PLAN.md`
 - `research/fang-yuan/VOLUME_IV_HOLDOUT_LOG.md`
+- `research/fang-yuan/VOLUME_V_COVERAGE.md`
+- `research/fang-yuan/VOLUME_V_HOLDOUT_PLAN.md`
+- `research/fang-yuan/VOLUME_V_HOLDOUT_LOG.md`
 - `research/fang-yuan/LOCAL_CORPUS_WORKFLOW.md`
 
 ## Research methodology
@@ -96,7 +99,8 @@ ruff check .
 - [x] Volume III (TXT 0406–0649) sequential review and pre-registered self-evaluation of held-out chapters 0446–0649.
 - [ ] Independent evaluation by a reviewer who did not participate in the profile synthesis.
 - [x] Volume IV (TXT volume-local chapters 1–372) sequential review and pre-registered self-evaluation of held-out chapters 21–372.
-- [ ] Sequential semantic review of Volume V and later volumes.
+- [ ] Volume V partial review: TXT chapters 1–210; paused at missing chapter 211. Six Volume V chapter headings remain unresolved.
+- [ ] Complete Volume V sequential review after missing chapters are restored.
 - [ ] Source-audited research profiles for Musk, Jobs, and Trump.
 - [ ] Evidence-linked retrieval and multi-round cross-examination.
 - [ ] User-controlled long-term memory and web interface.
