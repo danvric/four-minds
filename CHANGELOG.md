@@ -3,15 +3,16 @@
 ## [Unreleased] - 2026-12-04
 
 ### Added
-- Completed sequential review of Fang Yuan's Volume III (TXT chapters 0406–0649).
-- Pre-registered and completed a researcher self-evaluation of held-out Volume III chapters 0446–0649 against the frozen first-/second-volume profile.
-- Added a Volume III synthesis report and 12 chapter-grounded decision cases.
+- Completed sequential review of Fang Yuan's Volume III (TXT volume-local chapters 1–244).
+- Completed sequential review of Fang Yuan's Volume IV (TXT volume-local chapters 1–372).
+- Pre-registered and completed researcher self-evaluations of held-out Volume III chapters 41–244 and Volume IV chapters 21–372 against frozen prior profiles.
+- Added Volume III and IV synthesis reports and chapter-grounded decision-case catalogues.
 - Added a structural audit for the new user-supplied TXT snapshot, including six Volume V chapter-number gaps.
-- Updated the Fang Yuan research profile with bounded third-volume evidence, explicit counterexamples, and cost-bearer distinctions.
+- Updated the Fang Yuan research profile with bounded third-/fourth-volume evidence, explicit counterexamples, and cost-bearer distinctions.
 
 ### Clarified
 - The Volume III holdout result is not an independent blind evaluation; a separate evaluator is still required.
-- The TXT is suitable as the direct Volume III reading source but has not been proven complete or text-identical to the EPUB.
+- The TXT is suitable as the direct Volume III–IV reading source but has not been proven complete or text-identical to the EPUB; the Volume IV boundary differs by one chapter from the earlier EPUB audit.
 - The reviewed sequence now covers 649 / 2,340 chapters (27.74%) according to the prior EPUB structural map; the novel snapshot remains unfinished.
 
 ## [0.3.0] - 2026-12-04

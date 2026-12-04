@@ -21,11 +21,11 @@
 
 Research currently uses two user-supplied snapshots:
 - FANG-CANON-001: Chinese EPUB; used for Volumes I–II (global sequence 0001–0405).
-- FANG-CANON-002: Chinese TXT; used for Volume III (global sequence 0406–0649).
+- FANG-CANON-002: Chinese TXT; used for Volumes III–IV (volume-local chapters 1–244 and 1–372).
 
-The first three volumes have been read sequentially: 649 of 2,340 chapters (27.74%, using the prior EPUB structural audit as the denominator). Volume III's later 204 chapters were pre-registered as a held-out range and evaluated against the frozen first-/second-volume profile. This was a researcher self-evaluation, not an independent blind assessment.
+The first four volumes have been reviewed sequentially: 1,021 volume-local chapter entries (199 + 206 + 244 + 372). Volumes III and IV each include a pre-registered held-out range evaluated by researcher self-assessment, not an independent blind review. The old EPUB audit and new TXT differ by one chapter in the Volume IV boundary; until the EPUB can be compared directly, volume-local numbering is authoritative for TXT-based work and global numbering after 0649 is provisional.
 
-The TXT contains 2,334 detected chapter headings. Its fifth volume has six chapter numbers not detected by the structural audit (211, 411, 511, 611, 677, 811). The TXT has not been proven complete or text-identical to the EPUB. See `research/fang-yuan/TXT_AUDIT.md`.
+The TXT contains 2,334 detected chapter headings. Its fifth volume has six chapter numbers not detected by the structural audit (211, 411, 511, 611, 677, 811). Its Volume IV has 372 headings, while the earlier EPUB audit recorded 373 chapters for that volume; this one-chapter boundary discrepancy remains unresolved because the EPUB is not currently accessible. The TXT has not been proven complete or text-identical to the EPUB. See `research/fang-yuan/TXT_AUDIT.md`.
 
 The public repository stores metadata, chapter references, and original analytical summaries only. **Do not commit the EPUB, TXT, extracted chapter files, full-text indexes, or the generated SQLite database.** The local corpus tool stores full chapter text in `data/private/fang-yuan.sqlite3`, which is ignored by Git.
 
@@ -55,6 +55,11 @@ See:
 - `research/fang-yuan/VOLUME_III_DECISION_CASES.md`
 - `research/fang-yuan/VOLUME_III_HOLDOUT_PLAN.md`
 - `research/fang-yuan/VOLUME_III_HOLDOUT_LOG.md`
+- `research/fang-yuan/VOLUME_IV_COVERAGE.md`
+- `research/fang-yuan/VOLUME_IV_RESEARCH_REPORT.md`
+- `research/fang-yuan/VOLUME_IV_DECISION_CASES.md`
+- `research/fang-yuan/VOLUME_IV_HOLDOUT_PLAN.md`
+- `research/fang-yuan/VOLUME_IV_HOLDOUT_LOG.md`
 - `research/fang-yuan/LOCAL_CORPUS_WORKFLOW.md`
 
 ## Research methodology
@@ -90,7 +95,8 @@ ruff check .
 - [x] Volume II (EPUB 0200–0405) sequential review, coverage ledger, research report, and decision-case catalogue.
 - [x] Volume III (TXT 0406–0649) sequential review and pre-registered self-evaluation of held-out chapters 0446–0649.
 - [ ] Independent evaluation by a reviewer who did not participate in the profile synthesis.
-- [ ] Sequential semantic review of Volume IV and later volumes.
+- [x] Volume IV (TXT volume-local chapters 1–372) sequential review and pre-registered self-evaluation of held-out chapters 21–372.
+- [ ] Sequential semantic review of Volume V and later volumes.
 - [ ] Source-audited research profiles for Musk, Jobs, and Trump.
 - [ ] Evidence-linked retrieval and multi-round cross-examination.
 - [ ] User-controlled long-term memory and web interface.

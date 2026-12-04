@@ -41,10 +41,10 @@
 - [x] Fang Yuan Volume I sequential review (EPUB sequence 0001–0199).
 - [x] Freeze Volume II hypotheses after the exploratory opening tranche (0200–0205).
 - [x] Complete Fang Yuan Volume II sequential review (0200–0405), coverage ledger, report, and case catalogue.
-- [x] Complete Fang Yuan Volume III sequential review (TXT volume-local chapters 1–244; global sequence 0406–0649).
-- [x] Pre-register and self-evaluate the Volume III held-out range (0446–0649) against the frozen first-/second-volume profile.
-- [x] Revise the provisional Fang Yuan profile with Volume III evidence and counterexamples.
-- [ ] Continue sequential review with Volume IV (0650–1022), then challenge and revise the Fang Yuan model across later volumes.
+- [x] Complete Fang Yuan Volume III sequential review (TXT volume-local chapters 1–244) and self-evaluate held-out chapters 41–244.
+- [x] Complete Fang Yuan Volume IV sequential review (TXT volume-local chapters 1–372) and self-evaluate held-out chapters 21–372.
+- [x] Revise the provisional Fang Yuan profile with Volume III–IV evidence and counterexamples.
+- [ ] Continue sequential review with Volume V; fill the six missing TXT chapter headings before declaring the volume complete.
 - [ ] Independently evaluate the Fang Yuan profile using an evaluator who did not participate in its synthesis.
 - [ ] Record retrospective prior snapshots for the already-started Musk, Jobs, and Trump research threads; do not use them as blind baselines.
 
