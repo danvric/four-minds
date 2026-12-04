@@ -7,12 +7,13 @@ from four_minds.personas import PERSONAS, load_persona_profile
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 
-def test_all_persona_profiles_exist_and_are_provisional() -> None:
+def test_all_persona_profiles_exist_and_have_declared_status() -> None:
     assert set(PERSONAS) == {"musk", "jobs", "trump", "fang-yuan"}
     for slug in PERSONAS:
         profile = load_persona_profile(slug)
         if slug == "fang-yuan":
-            assert "初步原著核验" in profile
+            assert "Fang Yuan Profile v1.0.0" in profile
+            assert "尚未由未参与档案归纳的独立评审者验证" in profile
             assert "研究状态" in profile
         else:
             assert "Provisional" in profile
