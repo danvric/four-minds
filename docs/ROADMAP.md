@@ -41,9 +41,11 @@
 
 - [x] Fang Yuan Volume I sequential review (EPUB sequence 0001–0199).
 - [x] Freeze Volume II hypotheses after the exploratory opening tranche (0200–0205).
-- [ ] Complete Fang Yuan Volume II sequential review (0206–0405).
+- [x] Review Volume II chapters 0206–0215 against the frozen hypotheses.
+- [ ] Complete Fang Yuan Volume II sequential review (0216–0405).
 - [ ] Challenge and revise the Fang Yuan model across later volumes.
 - [ ] Select genuinely held-out Fang Yuan scenes from a not-yet-reviewed range.
+- [ ] Record retrospective prior snapshots for the already-started Musk, Jobs, and Trump research threads; do not use them as blind baselines.
 
 ## Non-goals for the early milestones
 

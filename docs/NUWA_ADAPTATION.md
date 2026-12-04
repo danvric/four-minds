@@ -71,7 +71,7 @@ The total tokens required to read and analyze the source material may remain sub
 - [ ] Complete the Volume II sequential review (0200–0405).
 - [ ] Create truly held-out test cases from source material not used in the extraction profile.
 - [ ] Run independent validation of the Fang Yuan profile.
-- [ ] Start fresh prior snapshots and six-track collection for Musk, Jobs, and Trump.
+- [ ] Record retrospective prior snapshots for the already-started Musk, Jobs, and Trump research threads; these cannot serve as blind baselines.
 
 ## Upstream references
 

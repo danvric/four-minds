@@ -10,6 +10,10 @@
 ### Changed
 - Updated the portable Skill to load only relevant persona references and use the adopted research protocol.
 - Strengthened independent-validation and source-coverage requirements.
+- Aligned package, Skill, and citation metadata at version 0.3.0.
+
+### Research progress
+- Sequentially reviewed EPUB chapters 0206–0215 and recorded seven provisional decision-case candidates with counterpoints.
 
 
 ## [Unreleased] - 2026-12-04
