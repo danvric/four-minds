@@ -19,13 +19,15 @@
 
 ## Fang Yuan: canon source and privacy
 
-Research currently uses two user-supplied snapshots:
-- FANG-CANON-001: Chinese EPUB; used for Volumes I–II (global sequence 0001–0405).
-- FANG-CANON-002: Chinese TXT; used for Volumes III–IV (volume-local chapters 1–244 and 1–372).
+The Fang Yuan research model is frozen as **v1.0.0**. Its core basis is the first four volumes, covering 1,021 story chapters and the user's chosen focus on the Immortal Zombie arc and earlier material. The profile is a fictional-character analytical lens, not an impersonation or claim to reproduce a real mind.
 
-The first four volumes have been reviewed sequentially: 1,021 volume-local chapter entries (199 + 206 + 244 + 372). An additional 210 chapters of Volume V have been reviewed, with chapters 1–20 as pilot and 21–210 as interim holdout work. Volume V is paused at the first missing chapter heading (211). The old EPUB audit and new TXT differ by one chapter in the Volume IV boundary; until the EPUB can be compared directly, volume-local numbering is authoritative for TXT-based work and global numbering after 0649 is provisional.
+Two user-supplied snapshots were cross-checked:
+- FANG-CANON-001: Chinese EPUB.
+- FANG-CANON-002: Chinese TXT.
 
-The TXT contains 2,334 detected chapter headings. Its fifth volume has six chapter numbers not detected by the structural audit (211, 411, 511, 611, 677, 811). Its Volume IV has 372 headings, while the earlier EPUB audit recorded 373 chapters for that volume; this one-chapter boundary discrepancy remains unresolved because the EPUB is not currently accessible. The TXT has not been proven complete or text-identical to the EPUB. See `research/fang-yuan/TXT_AUDIT.md`.
+The fifth volume was subsequently reviewed in sequence through chapter 656. This material is documented as post-freeze supplementary self-evaluation only; it was not used to rewrite v1.0.0 and is not an independent blind test. Chapters 657–951 of Volume V (excluding two no-update placeholders) and Volume VI chapters 1–368 are reserved for later holdout tests.
+
+The full six-volume structure contains 2,334 story-bearing chapter sections and seven title-only no-update placeholders. The TXT omits the no-update placeholders at Volume IV chapter 211 and Volume V chapters 211, 411, 511, 611, 677, and 811. The EPUB's final XHTML file contains both Volume VI chapters 367 and 368, so XHTML-file count is not the same as chapter count. The source alignment and volume mapping are documented in `research/fang-yuan/SOURCE_ALIGNMENT.md` and `research/fang-yuan/TXT_AUDIT.md`. The two files have not been exhaustively compared word-for-word.
 
 The public repository stores metadata, chapter references, and original analytical summaries only. **Do not commit the EPUB, TXT, extracted chapter files, full-text indexes, or the generated SQLite database.** The local corpus tool stores full chapter text in `data/private/fang-yuan.sqlite3`, which is ignored by Git.
 
@@ -44,6 +46,8 @@ See:
 - `sources/fang-yuan-sources.md`
 - `research/fang-yuan/EPUB_AUDIT.md`
 - `research/fang-yuan/TXT_AUDIT.md`
+- `research/fang-yuan/SOURCE_ALIGNMENT.md`
+- `research/fang-yuan/PROFILE_V1_FREEZE.md`
 - `research/fang-yuan/VOLUME_I_COVERAGE.md`
 - `research/fang-yuan/VOLUME_I_RESEARCH_REPORT.md`
 - `research/fang-yuan/VOLUME_I_DECISION_CASES.md`
@@ -97,10 +101,11 @@ ruff check .
 - [x] Nuwa-inspired research workflow adapted for Four Minds.
 - [x] Volume II (EPUB 0200–0405) sequential review, coverage ledger, research report, and decision-case catalogue.
 - [x] Volume III (TXT 0406–0649) sequential review and pre-registered self-evaluation of held-out chapters 0446–0649.
-- [ ] Independent evaluation by a reviewer who did not participate in the profile synthesis.
+- [ ] Independent evaluation by a reviewer who did not participate in the profile synthesis (including Fang Yuan v1.0.0).
 - [x] Volume IV (TXT volume-local chapters 1–372) sequential review and pre-registered self-evaluation of held-out chapters 21–372.
-- [ ] Volume V partial review: TXT chapters 1–210; paused at missing chapter 211. Six Volume V chapter headings remain unresolved.
-- [ ] Complete Volume V sequential review after missing chapters are restored.
+- [x] Fang Yuan Profile v1.0.0 frozen on the basis of Volumes I–IV.
+- [x] Volume V chapters 1–656 reviewed sequentially as post-freeze supplementary self-evaluation; not treated as an independent blind test.
+- [ ] Blind holdout evaluation using Volume V chapters 657–951 and Volume VI chapters 1–368.
 - [ ] Source-audited research profiles for Musk, Jobs, and Trump.
 - [ ] Evidence-linked retrieval and multi-round cross-examination.
 - [ ] User-controlled long-term memory and web interface.

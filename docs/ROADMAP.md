@@ -43,12 +43,13 @@
 - [x] Complete Fang Yuan Volume II sequential review (0200–0405), coverage ledger, report, and case catalogue.
 - [x] Complete Fang Yuan Volume III sequential review (TXT volume-local chapters 1–244) and self-evaluate held-out chapters 41–244.
 - [x] Complete Fang Yuan Volume IV sequential review (TXT volume-local chapters 1–372) and self-evaluate held-out chapters 21–372.
-- [x] Revise the provisional Fang Yuan profile with Volume III–IV evidence and counterexamples.
-- [x] Begin Volume V sequential review; complete chapters 1–210 in the TXT.
-- [ ] Restore and review missing Volume V chapters 211, 411, 511, 611, 677, and 811 before declaring the volume complete.
-- [ ] Continue Volume V sequential review from chapter 211.
-- [ ] Independently evaluate the Fang Yuan profile using an evaluator who did not participate in its synthesis.
+- [x] Finalize and freeze Fang Yuan Profile v1.0.0, using the user-selected core scope of the Immortal Zombie arc and earlier material (Volumes I–IV).
+- [x] Complete sequential Volume V reading through chapter 656 as supplementary post-freeze self-evaluation; do not rewrite v1.0.0 from this material.
+- [x] Reconcile the six Volume V no-update placeholders against the supplied EPUB; no story chapters are missing at those positions.
+- [ ] Blind-test v1.0.0 on Volume V chapters 657–951 and Volume VI chapters 1–368.
+- [ ] Independently evaluate Fang Yuan v1.0.0 using a reviewer who did not participate in its synthesis.
 - [ ] Record retrospective prior snapshots for the already-started Musk, Jobs, and Trump research threads; do not use them as blind baselines.
+- [ ] Build and independently test source-grounded v1.0 profiles for Musk, Jobs, and Trump.
 
 ## Non-goals for the early milestones
 

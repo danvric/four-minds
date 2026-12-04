@@ -70,3 +70,14 @@ A profile is ready for broader testing only when it has:
 - passing boundary and evidence-discipline tests.
 
 These are gates, not claims that the current profiles have met them. A report that has not been independently evaluated must say so.
+
+
+## Fang Yuan v1.0.0 holdout boundary
+
+The Fang Yuan profile is frozen as v1.0.0 using the first four volumes (the user's chosen core scope: the Immortal Zombie arc and earlier). Volume V chapters 1–656 were subsequently reviewed as supplementary self-evaluation and are not an independent blind test.
+
+The reserved holdout pool is:
+- Volume V, local chapters 657–951, excluding no-update placeholders 677 and 811 (293 story-bearing chapters).
+- Volume VI, local chapters 1–368 (368 story-bearing chapters).
+
+The resulting pool contains 661 story-bearing chapters. The test agent must see only the frozen profile and the test question. It must not see the relevant novel chapters, later-arc summaries, or answer key. A separate evaluator should score against a private answer key and the original source. See `research/fang-yuan/PROFILE_V1_FREEZE.md` and `research/fang-yuan/VOLUME_V_HOLDOUT_PLAN.md`.

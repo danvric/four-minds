@@ -2,22 +2,28 @@
 
 ## [Unreleased] - 2026-12-04
 
+### Frozen profile
+- Froze Fang Yuan Profile v1.0.0 using the first four volumes as the core evidence base, following the user's scope decision to prioritize the Immortal Zombie arc and earlier material.
+- Recorded Volume V chapters 1–656 as post-freeze supplementary self-evaluation only; the profile was not rewritten using this later material.
+- Reserved Volume V chapters 657–951 and Volume VI chapters 1–368 as the next holdout pool (661 story-bearing chapters).
+- Corrected the EPUB/TXT source alignment: six Volume V numbering gaps are title-only no-update placeholders; the Volume IV offset is caused by one omitted no-update placeholder; the final EPUB XHTML contains two final-volume chapter headings.
+
 ### Added
 - Completed sequential review of Fang Yuan's Volume III (TXT volume-local chapters 1–244).
 - Completed sequential review of Fang Yuan's Volume IV (TXT volume-local chapters 1–372).
 - Pre-registered and completed researcher self-evaluations of held-out Volume III chapters 41–244 and Volume IV chapters 21–372 against frozen prior profiles.
 - Added Volume III and IV synthesis reports and chapter-grounded decision-case catalogues.
-- Added a structural audit for the new user-supplied TXT snapshot, including six Volume V chapter-number gaps.
+- Added a cross-source structure audit for the user-supplied TXT and EPUB, identifying all seven title-only no-update placeholders and reconciling chapter numbering.
 - Updated the Fang Yuan research profile with bounded third-/fourth-volume evidence, explicit counterexamples, and cost-bearer distinctions.
 
 ### Clarified
 - The Volume III holdout result is not an independent blind evaluation; a separate evaluator is still required.
-- The TXT is suitable as the direct Volume III–IV reading source but has not been proven complete or text-identical to the EPUB; the Volume IV boundary differs by one chapter from the earlier EPUB audit.
-- The reviewed sequence now covers 649 / 2,340 chapters (27.74%) according to the prior EPUB structural map; the novel snapshot remains unfinished.
+- The TXT contains all 2,334 story-bearing chapter sections in the six-volume snapshot; seven no-update placeholders have no story text. The TXT and EPUB have not been exhaustively compared word-for-word.
+- The Fang Yuan profile's freeze status is distinct from independent validation; self-evaluation is not blind or independent.
 
 ### Research progress
-- Began Volume V review; chapters 1–210 are covered, with the formal holdout paused at missing chapter 211.
-- Added Volume V holdout plan, coverage, and interim log. The six missing chapter headings remain unresolved.
+- Completed sequential reading of Volume V chapters 1–656; the first 20 are pilot material and 21–656 are supplementary post-freeze self-evaluation.
+- Reserved Volume V 657–951 and Volume VI 1–368 for future blind testing.
 
 ## [0.3.0] - 2026-12-04
 
