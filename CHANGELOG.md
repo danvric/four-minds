@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.3.0] - 2026-12-04
+
+### Added
+- Nuwa-inspired staged research workflow adapted for Four Minds, including prior snapshots, six-track public-figure research, evidence extraction, held-out tests, and context-budget rules.
+- Reusable templates for prior snapshots, research notes, held-out cases, and evaluation reports.
+- Volume II baseline freeze and coverage ledger for Fang Yuan, distinguishing the exploratory opening chapters from the remaining review range.
+
+### Changed
+- Updated the portable Skill to load only relevant persona references and use the adopted research protocol.
+- Strengthened independent-validation and source-coverage requirements.
+
+
 ## [Unreleased] - 2026-12-04
 
 ### Added

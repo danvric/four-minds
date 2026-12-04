@@ -3,29 +3,34 @@
 ## [CASE-ID] — [Decision title]
 
 - **Person / character:**
-- **Decision date:**
-- **Decision context:**
-- **Primary objective claimed or inferred:**
-- **Constraints:**
-- **Sources:**
+- **Event date / chapter locator:**
+- **Source IDs:**
+- **Immediate objective:**
+- **Long-term objective claimed or inferred:**
+- **Available alternatives:**
+- **Constraints at decision time:**
+- **Information available at decision time:**
+- **Other actors and their incentives:**
 - **Evidence confidence:** low / medium / high
 
 ## What happened
 
-Summarize only what the sources establish.
+Summarize only what the sources establish. Separate action, dialogue, narrator/third-party framing, and outcome.
 
 ## Reasoning evidence
 
-Separate the subject's own stated reasoning from observer interpretation.
+- **Subject's own stated reason:**
+- **Observed behavior:**
+- **Researcher inference:**
 
-## Outcome
+## Outcome and cost
 
-Record near-term and longer-term outcomes, including uncertainty about causation.
+Include intended and unintended outcomes, near-term and later costs, and causal uncertainty.
 
 ## Counterevidence and alternative explanations
 
-What evidence challenges the proposed reasoning pattern? What other factors may explain the outcome?
+What evidence challenges the proposed reasoning pattern? What else may explain the result?
 
 ## Candidate model update
 
-What should change in the profile, and with what confidence?
+What should change in the profile, and with what confidence? Is the case confirming, disconfirming, or ambiguous?

@@ -43,6 +43,12 @@ See:
 - \`research/fang-yuan/DECISION_CASE_CATALOG.md\`
 - \`research/fang-yuan/LOCAL_CORPUS_WORKFLOW.md\`
 
+## Research methodology
+
+Four Minds uses a staged, evidence-first workflow adapted from [Nuwa Skill](https://github.com/alchaincyf/nuwa-skill): prior snapshots, source tracks, decision cases, counterevidence, held-out evaluation, and compact runtime profiles. The adaptation preserves Four Minds' no-impersonation rule and adds a sequential canon-review process for Fang Yuan. See [docs/NUWA_ADAPTATION.md](docs/NUWA_ADAPTATION.md) and [docs/RESEARCH_PROTOCOL.md](docs/RESEARCH_PROTOCOL.md).
+
+Reusable research templates are in `templates/`. Research notes are separate from runtime persona files to avoid repeatedly loading large source sets.
+
 ## Evidence discipline
 
 Every substantial claim should be traceable to a source and labeled as observed canon, interpretation, contested, or unknown. Distinguish the character's actions from narration, dialogue, and other characters' interpretations. Include counterexamples and narrative constraints. Fictional strategies are not automatically transferable to real life.
@@ -66,6 +72,8 @@ ruff check .
 - [x] Local EPUB audit and private chapter search workflow.
 - [x] Sequential first-volume review of EPUB chapters 0001–0199, with coverage ledger, case catalogue, counterexamples, and provisional research report.
 - [x] Nine preliminary cross-volume decision-case summaries.
+- [x] Nuwa-inspired research workflow adapted for Four Minds.
+- [x] Volume II hypothesis baseline and sequential coverage ledger.
 - [ ] Sequential semantic review of EPUB chapters 0200–2340.
 - [ ] Source-audited research profiles for Musk, Jobs, and Trump.
 - [ ] Evidence-linked retrieval and multi-round cross-examination.
