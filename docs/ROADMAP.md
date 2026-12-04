@@ -11,7 +11,6 @@
 
 - [x] Define staged research protocol, evidence labels, source hierarchy, and coverage boundaries.
 - [x] Add reusable prior-snapshot, research-note, decision-case, holdout, and evaluation templates.
-- [x] Separate research notes from concise runtime persona profiles.
 - [ ] Build source registers for all four profiles.
 - [ ] Review at least three decision cases per real-person profile.
 - [ ] Add profile-specific held-out evaluation questions.
@@ -41,10 +40,12 @@
 
 - [x] Fang Yuan Volume I sequential review (EPUB sequence 0001–0199).
 - [x] Freeze Volume II hypotheses after the exploratory opening tranche (0200–0205).
-- [x] Review Volume II chapters 0206–0215 against the frozen hypotheses.
 - [x] Complete Fang Yuan Volume II sequential review (0200–0405), coverage ledger, report, and case catalogue.
-- [ ] Continue sequential review with Volume III (0406–0649), then challenge and revise the Fang Yuan model across later volumes.
-- [ ] Select genuinely held-out Fang Yuan scenes from a not-yet-reviewed range (0406 onward).
+- [x] Complete Fang Yuan Volume III sequential review (TXT volume-local chapters 1–244; global sequence 0406–0649).
+- [x] Pre-register and self-evaluate the Volume III held-out range (0446–0649) against the frozen first-/second-volume profile.
+- [x] Revise the provisional Fang Yuan profile with Volume III evidence and counterexamples.
+- [ ] Continue sequential review with Volume IV (0650–1022), then challenge and revise the Fang Yuan model across later volumes.
+- [ ] Independently evaluate the Fang Yuan profile using an evaluator who did not participate in its synthesis.
 - [ ] Record retrospective prior snapshots for the already-started Musk, Jobs, and Trump research threads; do not use them as blind baselines.
 
 ## Non-goals for the early milestones

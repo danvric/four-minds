@@ -13,35 +13,49 @@
 
 ## Skill and runtime
 
-- \`skills/four-minds/\` is the portable Agent Skill. Its \`SKILL.md\` is the entry point; references are loaded as needed.
-- \`src/four_minds/\` is an optional Python runtime for individual analysis and first-pass roundtables.
-- \`tools/fang_yuan_corpus.py\` is a local-only EPUB indexer for chapter-grounded research.
+- `skills/four-minds/` is the portable Agent Skill. Its `SKILL.md` is the entry point; references are loaded as needed.
+- `src/four_minds/` is an optional Python runtime for individual analysis and first-pass roundtables.
+- `tools/fang_yuan_corpus.py` is a local-only EPUB indexer for chapter-grounded research.
 
 ## Fang Yuan: canon source and privacy
 
-The canon source is a user-supplied Chinese EPUB snapshot containing 2,340 chapter documents across six volumes; its final included chapter is marked unfinished. Volumes I and II (EPUB sequence 0001–0405) have been read sequentially. In total, 405 of the 2,340 chapter documents (17.31%) have received sequential semantic review. The remaining range is 0406–2340; the full snapshot has not been semantically reviewed.
+Research currently uses two user-supplied snapshots:
+- FANG-CANON-001: Chinese EPUB; used for Volumes I–II (global sequence 0001–0405).
+- FANG-CANON-002: Chinese TXT; used for Volume III (global sequence 0406–0649).
 
-The public repository stores metadata, chapter references, and original analytical summaries only. **Do not commit the EPUB, extracted chapter files, full-text indexes, or the generated SQLite database.** The local corpus tool stores full chapter text in \`data/private/fang-yuan.sqlite3\`, which is ignored by Git.
+The first three volumes have been read sequentially: 649 of 2,340 chapters (27.74%, using the prior EPUB structural audit as the denominator). Volume III's later 204 chapters were pre-registered as a held-out range and evaluated against the frozen first-/second-volume profile. This was a researcher self-evaluation, not an independent blind assessment.
+
+The TXT contains 2,334 detected chapter headings. Its fifth volume has six chapter numbers not detected by the structural audit (211, 411, 511, 611, 677, 811). The TXT has not been proven complete or text-identical to the EPUB. See `research/fang-yuan/TXT_AUDIT.md`.
+
+The public repository stores metadata, chapter references, and original analytical summaries only. **Do not commit the EPUB, TXT, extracted chapter files, full-text indexes, or the generated SQLite database.** The local corpus tool stores full chapter text in `data/private/fang-yuan.sqlite3`, which is ignored by Git.
 
 Build and search the local index:
 
-\`\`\`bash
+```bash
 python tools/fang_yuan_corpus.py audit path/to/reverend-insanity.epub
 python tools/fang_yuan_corpus.py build path/to/reverend-insanity.epub
 python tools/fang_yuan_corpus.py search "春秋蝉 重生"
 python tools/fang_yuan_corpus.py chapter 973
-\`\`\`
+```
 
 Search terms separated by spaces are combined with AND. Matches are literal substrings; inspect the full surrounding chapter before drawing conclusions.
 
 See:
-- \`sources/fang-yuan-sources.md\`
-- \`research/fang-yuan/EPUB_AUDIT.md\`
-- \`research/fang-yuan/VOLUME_I_COVERAGE.md\`
-- \`research/fang-yuan/VOLUME_I_RESEARCH_REPORT.md\`
-- \`research/fang-yuan/VOLUME_I_DECISION_CASES.md\`
-- \`research/fang-yuan/DECISION_CASE_CATALOG.md\`
-- \`research/fang-yuan/LOCAL_CORPUS_WORKFLOW.md\`
+- `sources/fang-yuan-sources.md`
+- `research/fang-yuan/EPUB_AUDIT.md`
+- `research/fang-yuan/TXT_AUDIT.md`
+- `research/fang-yuan/VOLUME_I_COVERAGE.md`
+- `research/fang-yuan/VOLUME_I_RESEARCH_REPORT.md`
+- `research/fang-yuan/VOLUME_I_DECISION_CASES.md`
+- `research/fang-yuan/VOLUME_II_COVERAGE.md`
+- `research/fang-yuan/VOLUME_II_RESEARCH_REPORT.md`
+- `research/fang-yuan/VOLUME_II_DECISION_CASES.md`
+- `research/fang-yuan/VOLUME_III_COVERAGE.md`
+- `research/fang-yuan/VOLUME_III_RESEARCH_REPORT.md`
+- `research/fang-yuan/VOLUME_III_DECISION_CASES.md`
+- `research/fang-yuan/VOLUME_III_HOLDOUT_PLAN.md`
+- `research/fang-yuan/VOLUME_III_HOLDOUT_LOG.md`
+- `research/fang-yuan/LOCAL_CORPUS_WORKFLOW.md`
 
 ## Research methodology
 
@@ -59,11 +73,11 @@ Do not copy substantial copyrighted passages into this repository. Keep the orig
 
 Python 3.10+.
 
-\`\`\`bash
+```bash
 python -m pip install -e ".[dev]"
 pytest
 ruff check .
-\`\`\`
+```
 
 ## Current scope
 
@@ -74,7 +88,9 @@ ruff check .
 - [x] Nine preliminary cross-volume decision-case summaries.
 - [x] Nuwa-inspired research workflow adapted for Four Minds.
 - [x] Volume II (EPUB 0200–0405) sequential review, coverage ledger, research report, and decision-case catalogue.
-- [ ] Sequential semantic review of EPUB chapters 0406–2340.
+- [x] Volume III (TXT 0406–0649) sequential review and pre-registered self-evaluation of held-out chapters 0446–0649.
+- [ ] Independent evaluation by a reviewer who did not participate in the profile synthesis.
+- [ ] Sequential semantic review of Volume IV and later volumes.
 - [ ] Source-audited research profiles for Musk, Jobs, and Trump.
 - [ ] Evidence-linked retrieval and multi-round cross-examination.
 - [ ] User-controlled long-term memory and web interface.

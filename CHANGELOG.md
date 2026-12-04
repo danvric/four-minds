@@ -1,5 +1,19 @@
 # Changelog
 
+## [Unreleased] - 2026-12-04
+
+### Added
+- Completed sequential review of Fang Yuan's Volume III (TXT chapters 0406–0649).
+- Pre-registered and completed a researcher self-evaluation of held-out Volume III chapters 0446–0649 against the frozen first-/second-volume profile.
+- Added a Volume III synthesis report and 12 chapter-grounded decision cases.
+- Added a structural audit for the new user-supplied TXT snapshot, including six Volume V chapter-number gaps.
+- Updated the Fang Yuan research profile with bounded third-volume evidence, explicit counterexamples, and cost-bearer distinctions.
+
+### Clarified
+- The Volume III holdout result is not an independent blind evaluation; a separate evaluator is still required.
+- The TXT is suitable as the direct Volume III reading source but has not been proven complete or text-identical to the EPUB.
+- The reviewed sequence now covers 649 / 2,340 chapters (27.74%) according to the prior EPUB structural map; the novel snapshot remains unfinished.
+
 ## [0.3.0] - 2026-12-04
 
 ### Added
@@ -14,23 +28,7 @@
 
 ### Research progress
 - Sequentially reviewed EPUB chapters 0206–0215 and recorded seven provisional decision-case candidates with counterpoints.
-
-
-## [Unreleased] - 2026-12-04
-
-### Added
-- Completed sequential review of Fang Yuan's Volume II (EPUB chapters 0200–0405), with a full coverage ledger, synthesis report, and structured decision cases.
-- Recorded cross-hypothesis evidence and counterexamples, including stale prior-life information, failed assumptions about cooperation, resource-estimation error, and the final pivot from Second Aperture Gu to Fixed Immortal Travel Gu.
-- Updated the public progress record to 405 / 2,340 chapter documents (17.31%); the EPUB snapshot remains unfinished and chapters 0406–2340 are not yet semantically reviewed.
-
-### Added
-- Sequential first-volume research of Fang Yuan covering EPUB chapters 0001–0199.
-- Volume I coverage ledger, original research synthesis, and structured decision-case catalogue.
-- Portable Skill reference summarizing the first-volume Fang Yuan profile and its counterexamples.
-
-### Clarified
-- Distinguished sequential semantic review of Volume I from structural inspection of the full 2,340-chapter EPUB snapshot.
-- Clarified that the Fang Yuan profile remains provisional and that the nine earlier cross-volume cases are preliminary selected samples.
+- Completed the full Volume II review (0200–0405) in a later milestone.
 
 ## [0.2.0] - 2026-12-03
 
@@ -43,7 +41,7 @@
 ### Changed
 - Bumped the package version to 0.2.0.
 - Excluded EPUB files and generated local databases from Git tracking.
-- Documented that the supplied snapshot ends at chapter 2340 with an unfinished marker.
+- Documented that the supplied EPUB snapshot ends at chapter 2340 with an unfinished marker.
 
 ### Not included
 - The copyrighted EPUB and full chapter text remain local and are not included in this repository.
