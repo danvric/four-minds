@@ -19,6 +19,11 @@
 ## [Unreleased] - 2026-12-04
 
 ### Added
+- Completed sequential review of Fang Yuan's Volume II (EPUB chapters 0200–0405), with a full coverage ledger, synthesis report, and structured decision cases.
+- Recorded cross-hypothesis evidence and counterexamples, including stale prior-life information, failed assumptions about cooperation, resource-estimation error, and the final pivot from Second Aperture Gu to Fixed Immortal Travel Gu.
+- Updated the public progress record to 405 / 2,340 chapter documents (17.31%); the EPUB snapshot remains unfinished and chapters 0406–2340 are not yet semantically reviewed.
+
+### Added
 - Sequential first-volume research of Fang Yuan covering EPUB chapters 0001–0199.
 - Volume I coverage ledger, original research synthesis, and structured decision-case catalogue.
 - Portable Skill reference summarizing the first-volume Fang Yuan profile and its counterexamples.

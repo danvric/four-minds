@@ -13,7 +13,7 @@
 - [第一卷研究报告](VOLUME_I_RESEARCH_REPORT.md)
 - [第一卷决策案例集](VOLUME_I_DECISION_CASES.md)
 
-第一卷假设仍属 provisional，仅在该卷范围内有证据支持；后续卷必须主动寻找反例。不要把本目录中早期选取的其他卷场景误读为已经完成相关章节的顺序阅读。
+第一卷假设仍属 provisional，仅在该卷范围内有证据支持；后续卷必须主动寻找反例。第二卷（0200—0405）现已完成顺序阅读，详见 [第二卷覆盖记录](VOLUME_II_COVERAGE.md)、[第二卷研究报告](VOLUME_II_RESEARCH_REPORT.md) 与 [第二卷决策案例](VOLUME_II_DECISION_CASES.md)。不要把本目录中早期选取的其他卷场景误读为已经完成相关章节的顺序阅读。
 
 ## 早期跨卷精选案例
 
