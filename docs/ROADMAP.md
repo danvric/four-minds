@@ -9,10 +9,13 @@
 
 ## Milestone 1 — Evidence-backed profiles
 
+- [x] Define staged research protocol, evidence labels, source hierarchy, and coverage boundaries.
+- [x] Add reusable prior-snapshot, research-note, decision-case, holdout, and evaluation templates.
+- [x] Separate research notes from concise runtime persona profiles.
 - [ ] Build source registers for all four profiles.
-- [ ] Review at least three decision cases per profile.
-- [ ] Add counterexamples and confidence labels.
+- [ ] Review at least three decision cases per real-person profile.
 - [ ] Add profile-specific held-out evaluation questions.
+- [ ] Independently evaluate all four profiles and record limitations.
 
 ## Milestone 2 — Evidence-linked retrieval
 
@@ -33,6 +36,14 @@
 - [ ] Add inspectable and editable decision history.
 - [ ] Add a web interface.
 - [ ] Add import/export and deletion controls.
+
+## Research work in progress
+
+- [x] Fang Yuan Volume I sequential review (EPUB sequence 0001–0199).
+- [x] Freeze Volume II hypotheses after the exploratory opening tranche (0200–0205).
+- [ ] Complete Fang Yuan Volume II sequential review (0206–0405).
+- [ ] Challenge and revise the Fang Yuan model across later volumes.
+- [ ] Select genuinely held-out Fang Yuan scenes from a not-yet-reviewed range.
 
 ## Non-goals for the early milestones
 

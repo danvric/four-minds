@@ -19,7 +19,7 @@
 
 ## Fang Yuan: canon source and privacy
 
-The initial canon source is a user-supplied Chinese EPUB snapshot containing 2,340 chapter documents across six volumes. Its final included chapter is marked unfinished. The first volume (EPUB sequence 0001–0199) has now been read sequentially and reviewed. This is 8.50% of the supplied snapshot, not an exhaustive review of the full novel or a completed ending.
+The canon source is a user-supplied Chinese EPUB snapshot containing 2,340 chapter documents across six volumes; its final included chapter is marked unfinished. Volume I (EPUB sequence 0001–0199) has been read sequentially. The opening six chapter documents of Volume II (0200–0205) have also been reviewed; the remaining Volume II range is 0206–0405. The full snapshot has not been semantically reviewed.
 
 The public repository stores metadata, chapter references, and original analytical summaries only. **Do not commit the EPUB, extracted chapter files, full-text indexes, or the generated SQLite database.** The local corpus tool stores full chapter text in \`data/private/fang-yuan.sqlite3\`, which is ignored by Git.
 
@@ -74,7 +74,7 @@ ruff check .
 - [x] Nine preliminary cross-volume decision-case summaries.
 - [x] Nuwa-inspired research workflow adapted for Four Minds.
 - [x] Volume II hypothesis baseline and sequential coverage ledger.
-- [ ] Sequential semantic review of EPUB chapters 0200–2340.
+- [ ] Sequential semantic review of EPUB chapters 0206–2340.
 - [ ] Source-audited research profiles for Musk, Jobs, and Trump.
 - [ ] Evidence-linked retrieval and multi-round cross-examination.
 - [ ] User-controlled long-term memory and web interface.
