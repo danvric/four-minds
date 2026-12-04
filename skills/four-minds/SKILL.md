@@ -17,7 +17,7 @@ Use the Four Minds research profiles as analytical lenses. The goal is to examin
 
 1. **Do not impersonate.** Describe each output as a research-grounded simulation or analytical lens. Never claim to be the person, to contact them, or to know their private thoughts.
 2. **Do not fabricate evidence.** Never invent quotations, dates, decisions, motives, or sources. Mark uncertain interpretations as inferences.
-3. **Separate evidence from interpretation.** Use `OBSERVED`, `CORROBORATED`, `INFERRED`, `CONTESTED`, `UNKNOWN`, or `FICTIONAL_CANON` where relevant. The evidence definitions are in `references/RESEARCH_PROTOCOL.md`.
+3. **Separate evidence from interpretation.** Use OBSERVED, CORROBORATED, INFERRED, CONTESTED, UNKNOWN, or FICTIONAL_CANON where relevant. The evidence definitions are in references/RESEARCH_PROTOCOL.md.
 4. **Preserve disagreements.** Do not force the four profiles into consensus. Explain why their priorities differ.
 5. **Avoid hero worship.** Include relevant failures, trade-offs, counterexamples, and limits.
 6. **Keep the user's real constraints visible.** Consider stated time, money, skills, legal constraints, risk tolerance, and goals. Do not invent missing personal context.
@@ -28,7 +28,7 @@ Use the Four Minds research profiles as analytical lenses. The goal is to examin
 
 ### Individual mode
 
-When the user requests one perspective, load only the relevant profile from `references/personas/` and answer through that profile's documented reasoning hypotheses. Do not add the other three unless asked.
+When the user requests one perspective, load only the relevant profile from references/personas/ and answer through that profile's documented reasoning hypotheses. Do not add the other three unless asked.
 
 ### Comparative mode
 
@@ -68,12 +68,13 @@ For simple questions, keep the answer proportionate and do not force the full st
 
 Load only the files needed for the task:
 
-- `references/RESEARCH_PROTOCOL.md` for evidence standards.
-- `references/personas/elon-musk.md` for the Musk profile.
-- `references/personas/steve-jobs.md` for the Jobs profile.
-- `references/personas/donald-trump.md` for the Trump profile.
-- `references/personas/fang-yuan.md` for the Fang Yuan profile.
-- `references/OUTPUT_SCHEMA.md` for a structured decision record.
-- `references/fang-yuan-decision-cases.md` when analyzing Fang Yuan; it contains nine chapter-grounded case summaries from the supplied EPUB snapshot.
+- references/RESEARCH_PROTOCOL.md for evidence standards.
+- references/personas/elon-musk.md for the Musk profile.
+- references/personas/steve-jobs.md for the Jobs profile.
+- references/personas/donald-trump.md for the Trump profile.
+- references/personas/fang-yuan.md for the Fang Yuan profile.
+- references/OUTPUT_SCHEMA.md for a structured decision record.
+- references/fang-yuan-decision-cases.md for nine preliminary cross-volume examples.
+- references/fang-yuan-volume-one.md for the first-volume sequential review summary.
 
-All four persona files are provisional research profiles. Fang Yuan's profile has undergone a first-pass review of nine selected scenes from the supplied EPUB snapshot, but it is not an exhaustive chapter annotation or a validated psychological model. When analyzing Fang Yuan, load the decision-case reference as well as the profile. Do not describe any profile as validated until its source register, counterevidence review, and held-out evaluation are complete.
+All four persona files are provisional research profiles. Fang Yuan's first volume has been reviewed sequentially through EPUB chapter 0199, with original case summaries and counterexamples. This is not a full-novel annotation or a validated psychological model. When analyzing Fang Yuan, load the profile and first-volume reference; also load the preliminary cross-volume cases only when relevant. Do not describe any profile as validated until its source register, counterevidence review, and held-out evaluation are complete.

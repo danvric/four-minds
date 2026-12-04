@@ -1,5 +1,16 @@
 # Changelog
 
+## [Unreleased] - 2026-12-04
+
+### Added
+- Sequential first-volume research of Fang Yuan covering EPUB chapters 0001–0199.
+- Volume I coverage ledger, original research synthesis, and structured decision-case catalogue.
+- Portable Skill reference summarizing the first-volume Fang Yuan profile and its counterexamples.
+
+### Clarified
+- Distinguished sequential semantic review of Volume I from structural inspection of the full 2,340-chapter EPUB snapshot.
+- Clarified that the Fang Yuan profile remains provisional and that the nine earlier cross-volume cases are preliminary selected samples.
+
 ## [0.2.0] - 2026-12-03
 
 ### Added
