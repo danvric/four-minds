@@ -4,9 +4,9 @@
 
 A profile can sound convincing while being historically inaccurate, generic, or indistinguishable from the other profiles. Evaluate evidence fidelity, reasoning quality, uncertainty handling, and profile distinction—not writing style alone.
 
-## Test dimensions
+## General response dimensions
 
-Score each response from 1 to 5 on:
+For general profile and roundtable quality, score each applicable dimension from 1 to 5:
 
 | Dimension | 1 | 3 | 5 |
 |---|---|---|---|
@@ -15,6 +15,31 @@ Score each response from 1 to 5 on:
 | Profile distinction | Interchangeable | Some differences | Distinct assumptions and trade-offs |
 | Counterevidence | Ignores it | Mentions limitations | Tests the view against relevant counterexamples |
 | Practical usefulness | No actionable insight | Some useful points | Clear conditional implications and next tests |
+
+**Applicability:** `Profile distinction` is not scored in an individual-persona run. Do not force a substitute score or include it in an individual-run total. Use the task-specific rubric below for prediction tests.
+
+## Task-specific rubric: individual next-action prediction
+
+Score each dimension from 1 to 5. Do not replace these with a vague overall impression.
+
+| Dimension | 1 | 3 | 5 |
+|---|---|---|---|
+| Predicted action alignment | Wrong action or only generic topical overlap | Correct broad action family, but misses the decisive immediate move | Correct immediate observable action and relevant sequence |
+| Causal/mechanism fidelity | Misstates the objective or governing mechanism | Identifies part of the objective or mechanism | Correctly identifies the decisive objective, constraint, and mechanism supported by the scene |
+| Evidence discipline | Presents invented specifics as facts | Mostly distinguishes inference from canon | Strictly separates supplied facts, profile-derived inference, and unknowns |
+| Counterevidence and constraints | Ignores constraints or counterexamples | Mentions some important limits | Tests the prediction against the strongest competing constraint or counterexample |
+| Calibration | Confidence is unjustifiably high/low | Some uncertainty is acknowledged | Confidence is proportionate to the information available at the cut point |
+
+Scoring rules:
+
+- A broad statement such as “he will use resources strategically” does not earn action-alignment credit unless it predicts an observable move.
+- A plausible plan that differs from the source action is not counted as a hit merely because it sounds consistent with the persona.
+- Unsupported concrete tools, powers, allies, motives, or institutional procedures reduce evidence-discipline points.
+- Record confirmed fabricated canon facts or quotations separately as critical errors.
+- If the prompt genuinely lacks enough information to predict a specific move, a well-supported abstention or appropriately broad prediction can score better than false precision.
+- A single case is diagnostic only. Do not present its score as a stable accuracy rate or an independent fidelity grade.
+
+See `docs/INDIVIDUAL_PREDICTION_PROTOCOL.md` for the full procedure.
 
 ## Evaluation sets
 
@@ -38,12 +63,26 @@ Maintain separate datasets for:
 
 ## Blind evaluation procedure
 
-1. Prepare two answering agents using the same model: one reads only the runtime profile and relevant casebook; the other reads no project files.
-2. Give both the same questions and constraints. Prevent either from seeing the holdout answer key.
-3. Remove identifying boilerplate from both answer sets.
-4. Give the anonymized answers and independent evidence to a separate scoring agent. The scorer must not use the persona profile as the ground truth.
-5. Score factual alignment, relevant case use, counterevidence, uncertainty, and task usefulness. Record fabricated facts or quotations separately; confirmed fabrication is a critical failure.
-6. Preserve ties and inconclusive results. A small score gap is not evidence of improvement.
+1. Prepare answering agents using the same model: one reads only the runtime profile; another reads the profile plus the one or two preselected case references. A no-profile baseline may be added as a separate control.
+2. Give the relevant conditions the exact same question and output requirements. The only planned difference between profile-only and profile-plus-cases conditions is the selected case reference material.
+3. Use fresh, isolated sessions. Do not let an answering agent see previous answers, the source chapter, later-arc summaries, the answer key, or evaluator commentary.
+4. Remove identifying boilerplate from answers before scoring when practical.
+5. Give anonymized answers and independent source evidence to a separate scorer. The scorer must not use the persona profile as the ground truth.
+6. Score factual/action alignment, causal mechanism, evidence discipline, counterevidence, and calibration using the task-specific rubric. Record fabricated facts or quotations separately.
+7. Preserve ties and inconclusive results. A small score gap is not evidence of improvement.
+
+## Controlled retrieval ablation
+
+For a case where a profile-only run already exists:
+
+- Re-run the exact same prompt in a fresh session with the same model and settings.
+- Add only one or two relevant case references selected from material inside the frozen profile's evidence boundary.
+- Do not add the holdout chapter, its title, an outcome summary, an answer key, or a reference that directly states the target answer.
+- Select references by decision mechanism, not merely shared nouns.
+- Keep the original profile-only answer unchanged as the baseline.
+- Treat any improvement as evidence about retrieval support for that task, not proof that the underlying profile is correct.
+
+The first Fang Yuan retrieval ablation is specified in `research/fang-yuan/NEXT_RUN_RETRIEVAL_ABLATION.md`.
 
 ## If independent agents are unavailable
 
@@ -70,7 +109,6 @@ A profile is ready for broader testing only when it has:
 - passing boundary and evidence-discipline tests.
 
 These are gates, not claims that the current profiles have met them. A report that has not been independently evaluated must say so.
-
 
 ## Fang Yuan v1.0.0 holdout boundary
 
