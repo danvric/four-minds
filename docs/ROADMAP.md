@@ -47,6 +47,9 @@
 - [x] Complete sequential Volume V reading through chapter 656 as supplementary post-freeze self-evaluation; do not rewrite v1.0.0 from this material.
 - [x] Reconcile the six Volume V no-update placeholders against the supplied EPUB; no story chapters are missing at those positions.
 - [ ] Blind-test v1.0.0 on Volume V chapters 657–951 and Volume VI chapters 1–368.
+- [x] Define a task-specific rubric and source-isolated protocol for individual next-action prediction.
+- [x] Prepare a controlled profile-plus-case-reference ablation without modifying the frozen v1.0.0 profile.
+- [ ] Run and compare the profile-plus-case-reference ablation for the first pilot question.
 - [ ] Independently evaluate Fang Yuan v1.0.0 using a reviewer who did not participate in its synthesis.
 - [ ] Record retrospective prior snapshots for the already-started Musk, Jobs, and Trump research threads; do not use them as blind baselines.
 - [ ] Build and independently test source-grounded v1.0 profiles for Musk, Jobs, and Trump.
