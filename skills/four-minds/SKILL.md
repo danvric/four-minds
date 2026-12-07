@@ -81,6 +81,6 @@ For simple questions, keep the structure proportionate.
 - \`references/OUTPUT_SCHEMA.md\` — structured decision output.
 - \`references/fang-yuan-volume-one.md\` — reviewed first-volume findings.
 - \`references/fang-yuan-decision-cases.md\` — preliminary cross-volume examples; selected only, not a full review.
-- \\`references/fang-yuan-institution-cases.md\\` — two in-scope examples of institutional access and entry into an existing operation.
+- \`references/fang-yuan-institution-cases.md\` — two in-scope examples of institutional access and entry into an existing operation.
 
 Profiles are versioned research snapshots. A frozen version means its content is locked for a defined evaluation run; it does not mean that it is independently validated or proven correct. Fang Yuan Profile v1.0.0 is frozen on the basis of the first four volumes, with the user's selected focus on the Immortal Zombie arc and earlier. Volume V chapters 1–656 are supplementary self-evaluation only; the reserved holdout is Volume V chapters 657–951 and Volume VI chapters 1–368. See \`docs/EVALUATION.md\` and \`research/fang-yuan/PROFILE_V1_FREEZE.md\` for boundaries. Do not silently revise a frozen version; create a new version after evaluation.
