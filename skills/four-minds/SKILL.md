@@ -28,7 +28,7 @@ Use the Four Minds research profiles as analytical lenses. The goal is to examin
 
 ### Individual mode
 
-When the user requests one perspective, load only the relevant profile from \`references/personas/\` and answer through its documented reasoning hypotheses. Do not add the other three unless asked.
+When the user requests one perspective, load the relevant persona profile and answer through its documented reasoning hypotheses. For a concrete source-based historical or fictional decision, also load only the one or two relevant case references described below. Do not load the other three personas unless asked.
 
 ### Comparative mode
 
