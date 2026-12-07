@@ -57,6 +57,7 @@ Use user context only when supplied by the user or explicitly authorized. Distin
 - Distinguish documented history/canon from an inference about a new situation.
 - If the relevant source has not been reviewed, say so rather than implying full coverage.
 - Keep the always-loaded profile concise; detailed cases and source notes belong in references.
+- For next-action predictions and source-based decision reconstruction, follow \`references/PREDICTION_PROTOCOL.md\`.
 - The canonical research-production process is \`docs/RESEARCH_PROTOCOL.md\`; its Nuwa-inspired adaptation is documented in \`docs/NUWA_ADAPTATION.md\`.
 
 ## Output format
@@ -75,9 +76,10 @@ For simple questions, keep the structure proportionate.
 ## Loading references
 
 - \`references/RESEARCH_PROTOCOL.md\` — evidence and runtime rules.
+- \`references/PREDICTION_PROTOCOL.md\` — prediction and source-based reconstruction checklist.
 - \`references/personas/elon-musk.md\`, \`steve-jobs.md\`, \`donald-trump.md\`, \`fang-yuan.md\` — individual profiles.
 - \`references/OUTPUT_SCHEMA.md\` — structured decision output.
 - \`references/fang-yuan-volume-one.md\` — reviewed first-volume findings.
 - \`references/fang-yuan-decision-cases.md\` — preliminary cross-volume examples; selected only, not a full review.
 
-Profiles are versioned research snapshots. A frozen version means its content is locked for a defined evaluation run; it does not mean that it is independently validated or proven correct. Fang Yuan Profile v1.0.0 is frozen on the basis of the first four volumes, with the user's selected focus on the Immortal Zombie arc and earlier. Volume V chapters 1–656 are supplementary self-evaluation only; the reserved holdout is Volume V chapters 657–951 and Volume VI chapters 1–368. See `docs/EVALUATION.md` and `research/fang-yuan/PROFILE_V1_FREEZE.md` for boundaries. Do not silently revise a frozen version; create a new version after evaluation.
+Profiles are versioned research snapshots. A frozen version means its content is locked for a defined evaluation run; it does not mean that it is independently validated or proven correct. Fang Yuan Profile v1.0.0 is frozen on the basis of the first four volumes, with the user's selected focus on the Immortal Zombie arc and earlier. Volume V chapters 1–656 are supplementary self-evaluation only; the reserved holdout is Volume V chapters 657–951 and Volume VI chapters 1–368. See \`docs/EVALUATION.md\` and \`research/fang-yuan/PROFILE_V1_FREEZE.md\` for boundaries. Do not silently revise a frozen version; create a new version after evaluation.
